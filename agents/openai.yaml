@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Tools"
+  short_description: "Search, read, create, and manage Obsidian notes from Codex"
+  default_prompt: "Search my vault for notes about X"
